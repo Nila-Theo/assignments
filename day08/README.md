@@ -3,6 +3,7 @@
 * rephrase the README describing a program that calculates electrical properties of crystals to be more clear and concise.
 * make a python code to create this program
 *  list any requirements needed to be downloaded for this program as part of a folder named "requirements" which i'll add next to the code file
+*  this is the latest code, make it so it both fit the readme instructions and is working as a desktop app that can later be downloaded in other pc
 
 # Tasks ahead:
 *** for now only pyro calculations were added to the program.
