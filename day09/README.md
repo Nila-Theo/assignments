@@ -12,6 +12,7 @@
 * update the requirements folder if needed based on the new code
 * how do i update the app, when open it shows the same as before
 * do steps 1-3
+* add an input place in the window to name the sample. in the export/apend option add the sample name as the first column
 
 
 # Changes in App
