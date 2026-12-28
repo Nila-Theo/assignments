@@ -19,11 +19,11 @@
 * scroll bar was added
 * current calculations using csv files extracted from measurements were added to app.
 * bat file for easier installation was set.
+* add input for naming the sample
 
 
 # Tasks ahead
-* making the current based on excel file work.
 * add a button that shows calculated graphs of current based on measurements excel files
-* add option for naming the sample
+* add error calculations for current, (and possibly average calculations and error for crystal dimensions).
 * UI improvement
 
