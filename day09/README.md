@@ -23,7 +23,8 @@
 
 
 # Tasks ahead
-* add a button that shows calculated graphs of current based on measurements excel files
+* add a button that shows calculated graphs of current based on measurements excel files (maybe)
 * add error calculations for current, (and possibly average calculations and error for crystal dimensions).
 * UI improvement
+* next is ferroelectricity if pyro is finished
 
