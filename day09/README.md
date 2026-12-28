@@ -1,7 +1,10 @@
 
 # AI Prompts
 
-## Ask Gemini
+## Ask Gemini (the readme file in the final assignment repository is also shared)
+* this is the original code, update it so that it could extract the time and CH2 columns in pyro measurement results from an excel file that organizes data the same way as the one i attached.  from this data i want the app to be able to recognize when data of CH2 (representing the current value in A) has reached a new equilibria (represented by an averaged plateau) and calculate the difference between average plateaus, producing a scalar of the difference value. the scalar is later used to calculate the pyroelectric coefficient. the change in plateau is because a laser shoots the crystal in a periodic pulse.
+* 
+
 
 ## Copilot agent in vs editor:
 * make a bat file for automated installation
