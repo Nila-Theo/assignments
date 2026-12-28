@@ -18,6 +18,7 @@
 * scroll bar was added
 * current calculations using csv files extracted from measurements were added to app.
 * bat file for easier installation was set.
+* UI improvement
 
 # Tasks ahead
 * making the current based on excel file work.
