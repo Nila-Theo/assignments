@@ -22,3 +22,5 @@
 # Tasks ahead
 * making the current based on excel file work.
 * add a button that shows calculated graphs of current based on measurements excel files
+* add option for naming the sample
+
